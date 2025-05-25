@@ -68,7 +68,7 @@ export const HeroSection = () => {
           </div>
         </div>
         <div className="max-width-lg mx-auto">
-          <h1 className="font-serif text-3xl md: text-5xl text-center mt-8 tracking-wide">
+          <h1 className="font-serif text-3xl md:text-5xl text-center mt-8 tracking-wide">
             {/* Building Exceptional User Experiences */}
             Hi there, I'm Farid
           </h1>
