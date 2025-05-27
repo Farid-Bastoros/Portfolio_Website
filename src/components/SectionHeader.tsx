@@ -1,0 +1,25 @@
+export const SectionHeader = ({
+  eyebrow,
+  title,
+  description,
+}: {
+  title: string;
+  eyebrow: string;
+  description: string;
+}) => {
+  return (
+    <>
+      <div className="flex justify-center">
+        <p className="uppercase font-semibold tracking-widest font-sans bg-gradient-to-r from-emerald-300 to-sky-400 text-center bg-clip-text text-transparent">
+          {eyebrow}
+        </p>
+      </div>
+      <h2 className="font-serif text-3xl text-center mt-6 md:text-5xl">
+        {title}
+      </h2>
+      <p className="text-white/60 text-center mt-4 md:text-lg max-w-md mx-auto lg:text-xl">
+        {description}
+      </p>{" "}
+    </>
+  );
+};
