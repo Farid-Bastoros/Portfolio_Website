@@ -187,7 +187,10 @@ export const ProjectsSection = () => {
                 <hr className="border-white/5 border-t-2 mt-4 md:mt-5" />
                 <ul className="flex flex-col gap-4 mt-4 md:mt-5">
                   {project.results.map((result) => (
-                    <li className="flex gap-2 text-sm md:text-base text-white/50">
+                    <li
+                      key={project.title}
+                      className="flex gap-2 text-sm md:text-base text-white/50"
+                    >
                       <span>
                         <CheckCircleIcon className="size-5 md:size-6" />
                       </span>
