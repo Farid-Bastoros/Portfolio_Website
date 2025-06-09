@@ -105,36 +105,41 @@ export const AboutSection = () => {
           description="Learn more about who I am, what I do, and what inspires me"
         />
         <div className="mt-20 flex flex-col gap-8">
-          <div className="grid sm:grid-cols-1 gap-8 md:grid-cols-5 lg:grid-cols-3">
-            <Card className="h-[320px] md:col-span-2 lg:col-span-1">
-              <CardHeader
-                title="My Reads"
-                description="Explore the books shaping my perspectives."
-              />
-              <div className="w-40 mx-auto mt-2 md:mt-0">
-                <Image src={bookImage} alt="Atomic Habits Book Cover" />
-              </div>
-            </Card>
+          <div className="flex flex-col gap-8">
+            <div className="grid sm:grid-cols-1 gap-8 md:grid-cols-5 lg:grid-cols-3">
+              <Card className="h-[320px] md:col-span-2 lg:col-span-1">
+                <CardHeader
+                  title="AWS"
+                  description="Explore the certs shaping my cloud journey."
+                />
+                <div className="w-40 mx-auto mt-2 md:mt-0">
+                  <Image src={CCPImage} alt="AWS CCP Badge" />
+                </div>
+              </Card>
 
-            <Card className="h-[320px] md:col-span-3 lg:col-span-2">
-              <CardHeader
-                title="My Toolbox"
-                description="Explore the technologies and tools I used to craft exceptional
-                digital experiences."
-                className=""
-              />
-
-              <ToolboxItems
-                items={toolboxItems}
-                className=""
-                itemsWrapperClassName="animate-move-left [animation-duration:30s]"
-              />
-              <ToolboxItems
-                items={toolboxItems}
-                className="mt-6 "
-                itemsWrapperClassName="animate-move-right [animation-duration:15s]"
-              />
-            </Card>
+              <Card className="h-[320px] md:col-span-3 lg:col-span-1">
+                <CardHeader
+                  title="Leetcode"
+                  description="Explore the milestones shaping my problem-solving journey."
+                />
+                <div className="w-full mx-auto mt-2 md:-mt-8 flex">
+                  <div className="w-1/2">
+                    <Image
+                      src={Leetcode50Image}
+                      alt="Atomic Habits Book Cover"
+                      className="w-full h-auto"
+                    />
+                  </div>
+                  <div className="w-1/2">
+                    <Image
+                      src={Leetcode100Image}
+                      alt="Atomic Habits Book Cover"
+                      className="w-full h-auto"
+                    />
+                  </div>
+                </div>
+              </Card>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 gap-8 md:grid-cols-5 lg:grid-cols-3">
@@ -182,41 +187,36 @@ export const AboutSection = () => {
               </div>
             </Card>
           </div>
-          <div className="flex flex-col gap-8">
-            <div className="grid sm:grid-cols-1 gap-8 md:grid-cols-5 lg:grid-cols-3">
-              <Card className="h-[320px] md:col-span-2 lg:col-span-1">
-                <CardHeader
-                  title="AWS"
-                  description="Explore the certs shaping my cloud journey."
-                />
-                <div className="w-40 mx-auto mt-2 md:mt-0">
-                  <Image src={CCPImage} alt="AWS CCP Badge" />
-                </div>
-              </Card>
+          <div className="grid sm:grid-cols-1 gap-8 md:grid-cols-5 lg:grid-cols-3">
+            <Card className="h-[320px] md:col-span-2 lg:col-span-1">
+              <CardHeader
+                title="My Reads"
+                description="Explore the books shaping my perspectives."
+              />
+              <div className="w-40 mx-auto mt-2 md:mt-0">
+                <Image src={bookImage} alt="Atomic Habits Book Cover" />
+              </div>
+            </Card>
 
-              <Card className="h-[320px] md:col-span-3 lg:col-span-1">
-                <CardHeader
-                  title="Leetcode"
-                  description="Explore the milestones shaping my problem-solving journey."
-                />
-                <div className="w-full mx-auto mt-2 md:-mt-8 flex">
-                  <div className="w-1/2">
-                    <Image
-                      src={Leetcode50Image}
-                      alt="Atomic Habits Book Cover"
-                      className="w-full h-auto"
-                    />
-                  </div>
-                  <div className="w-1/2">
-                    <Image
-                      src={Leetcode100Image}
-                      alt="Atomic Habits Book Cover"
-                      className="w-full h-auto"
-                    />
-                  </div>
-                </div>
-              </Card>
-            </div>
+            <Card className="h-[320px] md:col-span-3 lg:col-span-2">
+              <CardHeader
+                title="My Toolbox"
+                description="Explore the technologies and tools I used to craft exceptional
+                digital experiences."
+                className=""
+              />
+
+              <ToolboxItems
+                items={toolboxItems}
+                className=""
+                itemsWrapperClassName="animate-move-left [animation-duration:30s]"
+              />
+              <ToolboxItems
+                items={toolboxItems}
+                className="mt-6 "
+                itemsWrapperClassName="animate-move-right [animation-duration:15s]"
+              />
+            </Card>
           </div>
         </div>
       </div>
