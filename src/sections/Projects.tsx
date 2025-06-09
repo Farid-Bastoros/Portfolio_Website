@@ -7,7 +7,7 @@ import passwordProject from "@/assets/images/PasswordProject.png";
 import mazeProject from "@/assets/images/MazeProject.png";
 import shroomifyProject from "@/assets/images/Shroomify.png";
 
-import Image from "next/Image";
+import Image from "next/image";
 import CheckCircleIcon from "@/assets/icons/check-circle.svg";
 import ArrowUpRightIcon from "@/assets/icons/arrow-up-right.svg";
 import grainImage from "@/assets/images/grain.jpg";
