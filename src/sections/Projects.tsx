@@ -1,11 +1,16 @@
 import darkSaasLandingPage from "@/assets/images/dark-saas-landing-page.png";
-import lightSaasLandingPage from "@/assets/images/light-saas-landing-page.png";
+import RescueImage from "@/assets/images/rescue.png";
 import aiStartupLandingPage from "@/assets/images/ai-startup-landing-page.png";
 import revengeSystem from "@/assets/images/revenge-system.png";
 import getGrip from "@/assets/images/Get-a-grip.png";
 import passwordProject from "@/assets/images/PasswordProject.png";
 import mazeProject from "@/assets/images/MazeProject.png";
 import shroomifyProject from "@/assets/images/Shroomify.png";
+
+import portflioProject from "@/assets/images/Portfolio.png";
+import BankProject from "@/assets/images/Bank.png";
+
+import netflixProject from "@/assets/images/Netflix.png";
 
 import Image from "next/image";
 import CheckCircleIcon from "@/assets/icons/check-circle.svg";
@@ -22,7 +27,7 @@ const portfolioProjects = [
       { title: "Delivered scalable insights using LLMs and Document AI" },
     ],
     link: "https://github.com/Farid-Bastoros",
-    image: shroomifyProject,
+    image: BankProject,
   },
   {
     company: "November",
@@ -74,17 +79,29 @@ const portfolioProjects = [
     link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
     image: revengeSystem,
   },
+  // {
+  //   company: "May",
+  //   year: "2025",
+  //   title: "StatementIQ – Intelligent insights from bank statements",
+  //   results: [
+  //     { title: "Reduced statement processing time by 95%" },
+  //     { title: "Automated extraction of key financial indicators" },
+  //     { title: "Delivered scalable insights using LLMs and Document AI" },
+  //   ],
+  //   link: "https://github.com/Farid-Bastoros",
+  //   image: shroomifyProject,
+  // },
   {
-    company: "May",
-    year: "2025",
-    title: "StatementIQ – Intelligent insights from bank statements",
+    company: "April",
+    year: "2024",
+    title: "Rescue Mission — Drone Command Software",
     results: [
-      { title: "Reduced statement processing time by 95%" },
-      { title: "Automated extraction of key financial indicators" },
-      { title: "Delivered scalable insights using LLMs and Document AI" },
+      { title: "Enabled real-time drone navigation and pathfinding" },
+      { title: "Reached 93% code quality via CI tools" },
+      { title: "Achieved 90% test coverage with JUnit" },
     ],
     link: "https://github.com/Farid-Bastoros",
-    image: shroomifyProject,
+    image: RescueImage,
   },
   {
     company: "February",
@@ -109,20 +126,9 @@ const portfolioProjects = [
       { title: "Achieved 95% test coverage with Pytest" },
     ],
     link: "https://github.com/Farid-Bastoros",
-    image: aiStartupLandingPage,
+    image: netflixProject,
   },
-  {
-    company: "April",
-    year: "2024",
-    title: "Rescue Mission — Drone Command Software",
-    results: [
-      { title: "Enabled real-time drone navigation and pathfinding" },
-      { title: "Reached 93% code quality via CI tools" },
-      { title: "Achieved 90% test coverage with JUnit" },
-    ],
-    link: "https://github.com/Farid-Bastoros",
-    image: aiStartupLandingPage,
-  },
+
   {
     company: "July 2024",
     year: "Present",
@@ -135,7 +141,7 @@ const portfolioProjects = [
       },
     ],
     link: "https://github.com/Farid-Bastoros",
-    image: aiStartupLandingPage,
+    image: portflioProject,
   },
 ];
 

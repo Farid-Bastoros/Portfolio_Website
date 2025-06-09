@@ -1,18 +1,33 @@
 import StarIcon from "@/assets/icons/star.svg";
 import { Fragment } from "react";
 
+// const words = [
+//   "Performant",
+//   "Accessible",
+//   "Secure",
+//   "Interactive",
+//   "Scalable",
+//   "User Friendly",
+//   "Responsive",
+//   "Maintainable",
+//   "Search Optimized",
+//   "Usuable",
+//   "Reliable",
+// ];
+
 const words = [
-  "Performant",
-  "Accessible",
-  "Secure",
-  "Interactive",
-  "Scalable",
-  "User Friendly",
-  "Responsive",
-  "Maintainable",
-  "Search Optimized",
-  "Usuable",
-  "Reliable",
+  "Curious",
+  "Detail-Oriented",
+  "Passionate",
+  "Adaptable",
+  "Problem Solver",
+  "Empathetic",
+  "Collaborative",
+  "Creative",
+  "Persistent",
+  "Driven",
+  "Self-Motivated",
+  "Visionary",
 ];
 
 export const TapeSection = () => {
