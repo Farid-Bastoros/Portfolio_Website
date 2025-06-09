@@ -128,8 +128,11 @@ export const HeroSection = () => {
             Hi there, I'm Farid
           </h1>
           <p className="mt-4 text-center text-white/60 md:text-lg">
-            I specialize in transforming designs into functional,
-            high-performing web applications. Let's discuss your new project.
+            {/* I specialize in transforming designs into functional,
+            high-performing web applications. Let's discuss your new project. */}
+            Software Engineering Student at McMaster University | AWS Certified
+            Cloud Practitioner | Seeking Opportunities in Cloud & Software
+            Development
           </p>
         </div>
         <div className="flex flex-col md:flex-row justify-center items-center mt-8 gap-4">
