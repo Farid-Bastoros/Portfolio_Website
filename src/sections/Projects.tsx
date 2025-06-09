@@ -2,8 +2,8 @@ import darkSaasLandingPage from "@/assets/images/dark-saas-landing-page.png";
 import lightSaasLandingPage from "@/assets/images/light-saas-landing-page.png";
 import aiStartupLandingPage from "@/assets/images/ai-startup-landing-page.png";
 import revengeSystem from "@/assets/images/revenge-system.png";
-import getGrip from "@/assets/images/get-a-grip.png";
-import passwordProject from "@/assets/images/passwordProject.png";
+import getGrip from "@/assets/images/Get-a-grip.png";
+import passwordProject from "@/assets/images/PasswordProject.png";
 import mazeProject from "@/assets/images/MazeProject.png";
 import shroomifyProject from "@/assets/images/Shroomify.png";
 
