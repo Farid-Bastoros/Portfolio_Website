@@ -14,6 +14,15 @@ import CssIcon from "@/assets/icons/css3.svg";
 import ReactIcon from "@/assets/icons/react.svg";
 import ChromeIcon from "@/assets/icons/chrome.svg";
 import GithubIcon from "@/assets/icons/github.svg";
+
+import PythonIcon from "@/assets/icons/python-icon.svg";
+import DockerIcon from "@/assets/icons/docker.svg";
+import SonarQubeIcon from "@/assets/icons/sonarqube.svg";
+import MavenIcon from "@/assets/icons/maven.svg";
+import TailwindIcon from "@/assets/icons/tailwind.svg";
+import FlutterIcon from "@/assets/icons/flutterio.svg";
+import TensorFlowIcon from "@/assets/icons/tensorflow.svg";
+
 // import mapImage from "@/assets/images/map.png";
 import mapImage from "@/assets/images/Location-image.png";
 import smileMemoji from "@/assets/images/memoji-smile.png";
@@ -42,11 +51,36 @@ const toolboxItems = [
   },
   {
     title: "Python",
-    iconType: ChromeIcon,
+    iconType: PythonIcon,
   },
   {
     title: "GitHub",
     iconType: GithubIcon,
+  },
+  //////
+  {
+    title: "TensorFlow",
+    iconType: TensorFlowIcon,
+  },
+  {
+    title: "Flutter",
+    iconType: FlutterIcon,
+  },
+  {
+    title: "Tailwind CSS",
+    iconType: TailwindIcon,
+  },
+  {
+    title: "Maven",
+    iconType: MavenIcon,
+  },
+  {
+    title: "SonarQube",
+    iconType: SonarQubeIcon,
+  },
+  {
+    title: "Docker",
+    iconType: DockerIcon,
   },
 ];
 
@@ -65,8 +99,8 @@ const hobbies = [
   },
 
   {
-    title: "Hiking",
-    emoji: "🥾",
+    title: "Swimming",
+    emoji: "🏊‍♂️",
     left: "35%",
     top: "40%",
   },
