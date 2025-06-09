@@ -1,6 +1,12 @@
 import darkSaasLandingPage from "@/assets/images/dark-saas-landing-page.png";
 import lightSaasLandingPage from "@/assets/images/light-saas-landing-page.png";
 import aiStartupLandingPage from "@/assets/images/ai-startup-landing-page.png";
+import revengeSystem from "@/assets/images/revenge-system.png";
+import getGrip from "@/assets/images/get-a-grip.png";
+import passwordProject from "@/assets/images/passwordProject.png";
+import mazeProject from "@/assets/images/MazeProject.png";
+import shroomifyProject from "@/assets/images/Shroomify.png";
+
 import Image from "next/Image";
 import CheckCircleIcon from "@/assets/icons/check-circle.svg";
 import ArrowUpRightIcon from "@/assets/icons/arrow-up-right.svg";
@@ -40,6 +46,116 @@ const portfolioProjects = [
       { title: "Increased mobile traffic by 35%" },
     ],
     link: "https://youtu.be/Z7I5uSRHMHg",
+    image: aiStartupLandingPage,
+  },
+  ////
+  {
+    company: "McMaster University",
+    year: "2022",
+    title: "Revenge Of The Recycling System",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
+    image: revengeSystem,
+  },
+  {
+    company: "McMaster University",
+    year: "2023",
+    title: "Get A Grip",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
+    image: getGrip,
+  },
+
+  {
+    company: "McMaster University",
+    year: "2023",
+    title: "Password Resilience Analyzer",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
+    image: passwordProject,
+  },
+  {
+    company: "McMaster University",
+    year: "2023",
+    title: "Maze Solving Algorithm",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
+    image: mazeProject,
+  },
+  {
+    company: "McMaster University",
+    year: "2023",
+    title: "Shroomify - Mushroom Identification App",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
+    image: shroomifyProject,
+  },
+  {
+    company: "McMaster University",
+    year: "2023",
+    title: "StatementIQ – Intelligent insights from bank statements",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
+    image: shroomifyProject,
+  },
+  {
+    company: "Carleton University",
+    year: "2023",
+    title: "Netflix Data Analyzer — Data Analysis Application",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
+    image: aiStartupLandingPage,
+  },
+  {
+    company: "McMaster University",
+    year: "2023",
+    title: "Rescue Mission — Drone Command Software",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
+    image: aiStartupLandingPage,
+  },
+  {
+    company: "McMaster University",
+    year: "2023",
+    title: "Personal Portfolio",
+    results: [
+      { title: "Enhanced user experience by 40%" },
+      { title: "Improved site speed by 50%" },
+      { title: "Increased mobile traffic by 35%" },
+    ],
+    link: "https://www.notion.so/Hi-I-m-Farid-Bastoros-d269edd5cf14412986cdc6c99d348694?source=copy_link",
     image: aiStartupLandingPage,
   },
 ];

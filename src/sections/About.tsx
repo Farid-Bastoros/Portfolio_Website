@@ -117,7 +117,7 @@ export const AboutSection = () => {
                 </div>
               </Card>
 
-              <Card className="h-[320px] md:col-span-3 lg:col-span-1">
+              <Card className="h-[320px] md:col-span-3 lg:col-span-2">
                 <CardHeader
                   title="Leetcode"
                   description="Explore the milestones shaping my problem-solving journey."
@@ -127,14 +127,14 @@ export const AboutSection = () => {
                     <Image
                       src={Leetcode50Image}
                       alt="Atomic Habits Book Cover"
-                      className="w-full h-auto"
+                      className="w-full h-auto max-h-40 lg:mt-10 object-contain"
                     />
                   </div>
                   <div className="w-1/2">
                     <Image
                       src={Leetcode100Image}
                       alt="Atomic Habits Book Cover"
-                      className="w-full h-auto"
+                      className="w-full h-auto max-h-40 lg:mt-10 object-contain"
                     />
                   </div>
                 </div>
