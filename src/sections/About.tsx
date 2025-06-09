@@ -5,6 +5,7 @@ import bookImage from "@/assets/images/book-cover.png";
 import CCPImage from "@/assets/images/AWS-CCP.png";
 import Leetcode50Image from "@/assets/images/2024-50.gif";
 import Leetcode100Image from "@/assets/images/2024-100.gif";
+import mcmasterLogo from "@/assets/images/McMaster-logo.png";
 
 import Image from "next/image";
 import JavaScriptIcon from "@/assets/icons/square-js.svg";
@@ -13,7 +14,8 @@ import CssIcon from "@/assets/icons/css3.svg";
 import ReactIcon from "@/assets/icons/react.svg";
 import ChromeIcon from "@/assets/icons/chrome.svg";
 import GithubIcon from "@/assets/icons/github.svg";
-import mapImage from "@/assets/images/map.png";
+// import mapImage from "@/assets/images/map.png";
+import mapImage from "@/assets/images/Location-image.png";
 import smileMemoji from "@/assets/images/memoji-smile.png";
 import { CardHeader } from "@/components/CardHeader";
 import { ToolboxItems } from "@/components/ToolboxItems";
@@ -106,6 +108,21 @@ export const AboutSection = () => {
         />
         <div className="mt-20 flex flex-col gap-8">
           <div className="flex flex-col gap-8">
+            <div className="grid sm:grid-cols-1 gap-8 md:grid-cols-1 lg:grid-cols-1">
+              <Card className="h-[220px] md:col-span-1 lg:col-span-1">
+                <CardHeader
+                  title="CGPA 3.8"
+                  // description="Explore the certs shaping my cloud journey."
+                  description=""
+                />
+                <div className="w-40 mx-auto mt-2 md:mt-0">
+                  <Image src={mcmasterLogo} alt="AWS CCP Badge" />
+                </div>
+              </Card>
+            </div>
+          </div>
+
+          <div className="flex flex-col gap-8">
             <div className="grid sm:grid-cols-1 gap-8 md:grid-cols-5 lg:grid-cols-3">
               <Card className="h-[320px] md:col-span-2 lg:col-span-1">
                 <CardHeader
@@ -122,7 +139,7 @@ export const AboutSection = () => {
                   title="Leetcode"
                   description="Explore the milestones shaping my problem-solving journey."
                 />
-                <div className="w-full mx-auto mt-2 md:-mt-8 flex">
+                <div className="w-full mx-auto mt-2 md:-mt-8 lg:-mt-14 flex">
                   <div className="w-1/2">
                     <Image
                       src={Leetcode50Image}
